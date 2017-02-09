@@ -1,1 +1,1 @@
-jsbench.me wiki# 
+# jsbench.me wiki
