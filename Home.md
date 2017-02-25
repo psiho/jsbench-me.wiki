@@ -5,3 +5,8 @@
 Execute and compare execution speed of different JavaScript code snippets. Share it and collaborate with others online through simple and short URL.
 
 ![screenshot](https://github.com/psiho/jsbench-me/blob/master/images/screenshot-0.2.png)
+
+### Some basic examples:
+* including external libraries - [JQuery vs native selector](https://jsbench.me/ehizltusdj)
+* testing async code with `deferred.resolve()` - [setTimeout](https://jsbench.me/rbizlulhi9)
+* using Setup JavaScript to prepare test environment - [map vs for loop](https://jsbench.me/5fizlui8g7)
