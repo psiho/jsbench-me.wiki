@@ -1,3 +1,17 @@
+# v0.3.6-0-beta - 2017-10-06
+## New features
+* user profile page listing all (public) test suites user created
+
+## Improvements
+* some fields were limited to 100 characters and now are 2048
+* validation errors are less cryptic now
+
+## Bugfixes
+
+none
+
+---
+
 # v0.3.5-0-beta - 2016-02-24
 ## New features
 none
