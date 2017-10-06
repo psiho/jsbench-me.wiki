@@ -3,7 +3,7 @@
 * user profile page listing all (public) test suites user created
 
 ## Improvements
-* some fields were limited to 100 characters and now are 2048
+* some fields were limited to 1000 characters and now are 2048
 * validation errors are less cryptic now
 
 ## Bugfixes
