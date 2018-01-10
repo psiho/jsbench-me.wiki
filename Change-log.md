@@ -6,7 +6,7 @@ none
 * updated libraries (Mobx, mobx-react, lodash, platform, Benchmark.js)
 
 ## Bugfixes
-* Wrong test results in rare cases like https://jsbench.me/b6jc7mxsfo/1 was reported (issue #11). Fixed by upgrading Mobx
+* Wrong test results in rare cases like https://jsbench.me/b6jc7mxsfo/1 was reported ([issue #11](https://github.com/psiho/jsbench-me/issues/11)). Fixed by upgrading Mobx
 
 ---
 # v0.4.1-beta - 2018-01-08
