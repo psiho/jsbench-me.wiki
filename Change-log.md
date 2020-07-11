@@ -1,3 +1,25 @@
+# v1.0.0 - 2020-07-12
+This is a complete rewrite of the app to Typescript, with a lot of optimizations and new features.
+
+## New features
+- dark/light theme
+- run individual tests (using mini sideNav)
+- reorder test cases using drag&drop (desktop only) or arrows in the mini-sideNav
+- resize editors (manually by dragging, automatic depending on code size or by preset)
+- case code error now reported in console and UI
+- progress indicator for all async (API) events
+
+## Improvements
+* all libraries updated and optimized. React 16.13.1, Mobx 15.5.4 and Mobx-react-lite, Webpack 4,...
+* Loading speed is greatly improved (double), by cutting down on dependencies. React-router dependency removed, CodeMirror replaced with much lighter CodeJar/Prismjs, custom fonts removed, font icons replaced with react-icons (svg), bunch of smaller libraries removed, build optimized in chunks, etc.
+* backend (AWS) is put into source control and build&deploy scripts to create AWS infrastructure easily and automatically (CloudFormation, DynamoDB, Cognito, API Gateway, Lambda,...)
+* User registration moved from verification code to email link and AWS SES mailing
+* all above plus making code better is 90% of the work needed to make JSBencme an OpenSource project. Stay tuned.
+
+## Bugfixes
+* All issues reported were fixed. Too many and too small to mention all. 
+
+---
 # v0.4.2-beta - 2018-01-10
 ## New features
 none
