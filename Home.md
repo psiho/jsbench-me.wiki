@@ -1,5 +1,8 @@
 ![](https://github.com/psiho/jsbench-me/blob/master/images/jsbenchme-logo-100.png)
 
+
+
+**v1.1 started. Leave feature requests in Issues or Discussions for a chance to include those in the next release**
 ***
 ## V1 is out (2020-07-12)! Complete rewrite done. Find more about it in the [ChangeLog](https://github.com/psiho/jsbench-me/wiki/Change-log). Bug reports and feature requests needed!
 ***
