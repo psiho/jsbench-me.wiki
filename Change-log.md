@@ -1,3 +1,20 @@
+# v1.1.0 - 2021-05-01
+Mostly bugfixing as requested by users with a few minor features.
+
+## Bug fixes
+- "miniNav" case navigation was not working properly on some browsers. Simplified to work on all.
+- WebKit browsers (Safari on Mac) had a big issue with code editor which basically made editor useless.
+- Suite description text was not visible when using dark theme
+- Inline scripts in SetupHTML were parsed incorrectly. Completely disaled inline scripts in SetupHTML as those should be used in SetupJS instead.
+
+## Improvements
+* Max length of SetupHTML and SetupJS increased from 2048 characters to 4096 characters. Code limits remain at 2048.
+* User menus now close when clicked outside
+* Wehn running async/deferred tests, error management was not possible so testing could hang. Now, both errors are handled and displayed without affecting the rest of suite tests.
+
+## Other
+* Patreon link added - your help with hosting costs and development costs is appriciated!
+---
 # v1.0.0 - 2020-07-12
 This is a complete rewrite of the app to Typescript, with a lot of optimizations and new features.
 
