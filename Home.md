@@ -2,9 +2,8 @@
 
 
 
-**v1.1 started. Leave feature requests in Issues or Discussions for a chance to include those in the next release**
 ***
-## V1 is out (2020-07-12)! Complete rewrite done. Find more about it in the [ChangeLog](https://github.com/psiho/jsbench-me/wiki/Change-log). Bug reports and feature requests needed!
+## V1.1 is out (2021-05-01)! Minor updates from the list of requests received. Find more about it in the [ChangeLog](https://github.com/psiho/jsbench-me/wiki/Change-log). I'll continue to work on 1.2 very soon to cover some more complex features requested
 ***
 [Jsbench.me](https://jsbench.me) is performance benchmarking playground for JavaScript, heavily inspired and influenced by jsperf.com and jsfiddle.net. It uses Benchmarkjs.com to execute test suites.
 
