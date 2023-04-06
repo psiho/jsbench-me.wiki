@@ -1,3 +1,17 @@
+# v1.2.10 - 2023-04-07
+Upgrade to latest React, Mobx. Switch to Vite from CRA. Bugfixing and a few features.
+
+## Bug fixes
+- code editor - fix background color in dark mode for operators (#60)
+- Firefox and some other browsers had issues with drag&drop which made code editing almost unusable there. Until this is permanently solved, drag&drop handle is now only "minibar" which appears onMouseOver (or tap on mobile) (#48)
+
+## Improvements
+* Inline scripts are reintroduced to SetupHTML as requested in #36
+* Tests can now be sorted by speed after running (#29)
+* ops/s are formatted to be more readable and comparable (#50)
+* improved responsiveness, added mobile menu, app is now much more usable on small screens
+
+---
 # v1.1.0 - 2021-05-01
 Mostly bugfixing as requested by users with a few minor features.
 
